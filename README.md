@@ -90,6 +90,19 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Nookal Agentic Access](https://apis.io/agentic-access/nookal/nookal-agentic-access/)
 
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [AddPatientRequest](https://apis.io/schemas/nookal/nookal-add-patient-request/)
+- [Envelope](https://apis.io/schemas/nookal/nookal-envelope/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Nookal Context](https://apis.io/jsonld/nookal/nookal-context/)
+
 #### Collections (6)
 
 Postman and Open Collection request collections.
@@ -101,12 +114,28 @@ Postman and Open Collection request collections.
 - [Nookal Appointments Patients API](https://apis.io/collections/nookal/open-nookal-patients-api/)
 - [Nookal Appointments Verification API](https://apis.io/collections/nookal/open-nookal-verification-api/)
 
-#### Security (2)
+#### Overlays (4)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Nookal Appointments Api Certification Overlay](https://apis.io/overlays/nookal/nookal-appointments-api-certification-overlay/)
+- [Nookal Clinic Api Certification Overlay](https://apis.io/overlays/nookal/nookal-clinic-api-certification-overlay/)
+- [Nookal Patients Api Certification Overlay](https://apis.io/overlays/nookal/nookal-patients-api-certification-overlay/)
+- [Nookal Verification Api Certification Overlay](https://apis.io/overlays/nookal/nookal-verification-api-certification-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Nookal API Rules](https://apis.io/rules/nookal/nookal-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Nookal Authentication](https://apis.io/security/nookal/nookal-authentication/)
 - [Nookal Domain Security](https://apis.io/security/nookal/nookal-domain-security/)
+- [Nookal Trust Center](https://apis.io/security/nookal/nookal-trust-center/)
 
 #### Plans and pricing (1)
 
@@ -133,24 +162,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.nookal.com)
 - [Documentation](https://api.nookal.com/developers)
 - [Pricing](https://www.nookal.com/pricing)
-- [Sign up](https://www.nookal.com/signup)
 - [Support](https://support.nookal.com)
+- [Changelog](https://www.nookal.com/releases/client-registration-forms)
 - [Blog](https://www.nookal.com/news)
+- [Security](http://www.nookal.com/security)
+- [Terms of service](http://www.nookal.com/terms)
+- [Privacy policy](http://www.nookal.com/privacy)
+- [Status](https://status.nookal.com/)
 
 ## API Evangelist rating
 
-**Kin Score 28.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 43.0 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Discoverability | 73.2 |
+| Contract quality | 46.8 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 36.9 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 19.6** — agent-aware
+**Agent readiness 20.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -173,8 +206,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 9.4** — Health
+**Regulatory alignment 4.7** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/nookal/](https://apis.io/providers/nookal/).
 
