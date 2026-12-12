@@ -161,6 +161,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.nookal.com)
 - [Documentation](https://api.nookal.com/developers)
+- [Getting started](https://api.nookal.com/developers#)
 - [Pricing](https://www.nookal.com/pricing)
 - [Support](https://support.nookal.com)
 - [Changelog](https://www.nookal.com/releases/client-registration-forms)
